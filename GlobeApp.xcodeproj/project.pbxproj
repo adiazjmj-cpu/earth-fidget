@@ -1,0 +1,456 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C00000000000000000000001 /* GlobeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* GlobeApp.swift */; };
+		C00000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* ContentView.swift */; };
+		C00000000000000000000003 /* GlobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* GlobeView.swift */; };
+		C00000000000000000000004 /* GlobeScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* GlobeScene.swift */; };
+		C00000000000000000000005 /* BorderData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* BorderData.swift */; };
+		C00000000000000000000006 /* HapticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* HapticsManager.swift */; };
+		C00000000000000000000007 /* RippleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* RippleManager.swift */; };
+		C00000000000000000000008 /* CountryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* CountryCard.swift */; };
+		C00000000000000000000009 /* earth-texture-4096x2048.png in Resources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000A /* earth-texture-4096x2048.png */; };
+		C0000000000000000000000A /* borders-10m-slim.geojson in Resources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000B /* borders-10m-slim.geojson */; };
+		C00000000000000000000020 /* country-names.csv in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000020 /* country-names.csv */; };
+		C00000000000000000000021 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000021 /* Localizable.xcstrings */; };
+		C0000000000000000000000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000C /* Assets.xcassets */; };
+		C0000000000000000000000E /* milky-way-4096.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000010 /* milky-way-4096.jpg */; };
+		C0000000000000000000000F /* milky-way-8k.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000011 /* milky-way-8k.jpg */; };
+		C0000000000000000000000C /* SceneKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000D /* SceneKit.framework */; };
+		C0000000000000000000000D /* CoreHaptics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000E /* CoreHaptics.framework */; };
+		C00000000000000000000010 /* LiquidGlass.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000012 /* LiquidGlass.swift */; };
+		C00000000000000000000011 /* QuizPassport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000013 /* QuizPassport.swift */; };
+		C00000000000000000000012 /* GlobeOverlays.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000014 /* GlobeOverlays.swift */; };
+		C00000000000000000000013 /* AdBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000015 /* AdBanner.swift */; };
+		C00000000000000000000014 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = D00000000000000000000002 /* GoogleMobileAds */; };
+		C00000000000000000000015 /* RemoveAdsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000016 /* RemoveAdsStore.swift */; };
+		C00000000000000000000016 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000017 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* GlobeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobeApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* GlobeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobeView.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* GlobeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobeScene.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* BorderData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BorderData.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* HapticsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsManager.swift; sourceTree = "<group>"; };
+		B00000000000000000000007 /* RippleManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RippleManager.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* CountryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryCard.swift; sourceTree = "<group>"; };
+		B00000000000000000000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B0000000000000000000000A /* earth-texture-4096x2048.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "earth-texture-4096x2048.png"; sourceTree = "<group>"; };
+		B0000000000000000000000B /* borders-10m-slim.geojson */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "borders-10m-slim.geojson"; sourceTree = "<group>"; };
+		B00000000000000000000020 /* country-names.csv */ = {isa = PBXFileReference; lastKnownFileType = text.csv; path = "country-names.csv"; sourceTree = "<group>"; };
+		B00000000000000000000021 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = "Localizable.xcstrings"; sourceTree = "<group>"; };
+		B00000000000000000000010 /* milky-way-4096.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "milky-way-4096.jpg"; sourceTree = "<group>"; };
+		B00000000000000000000011 /* milky-way-8k.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "milky-way-8k.jpg"; sourceTree = "<group>"; };
+		B0000000000000000000000C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B0000000000000000000000D /* SceneKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SceneKit.framework; path = System/Library/Frameworks/SceneKit.framework; sourceTree = SDKROOT; };
+		B0000000000000000000000E /* CoreHaptics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreHaptics.framework; path = System/Library/Frameworks/CoreHaptics.framework; sourceTree = SDKROOT; };
+		B0000000000000000000000F /* GlobeApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GlobeApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000012 /* LiquidGlass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidGlass.swift; sourceTree = "<group>"; };
+		B00000000000000000000013 /* QuizPassport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizPassport.swift; sourceTree = "<group>"; };
+		B00000000000000000000014 /* GlobeOverlays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobeOverlays.swift; sourceTree = "<group>"; };
+		B00000000000000000000015 /* AdBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdBanner.swift; sourceTree = "<group>"; };
+		B00000000000000000000016 /* RemoveAdsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoveAdsStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000017 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B00000000000000000000018 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = Products.storekit; path = ../Products.storekit; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0000000000000000000000C /* SceneKit.framework in Frameworks */,
+				C0000000000000000000000D /* CoreHaptics.framework in Frameworks */,
+				C00000000000000000000014 /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000002 /* GlobeApp */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000001 /* GlobeApp.swift */,
+				B00000000000000000000002 /* ContentView.swift */,
+				B00000000000000000000003 /* GlobeView.swift */,
+				B00000000000000000000004 /* GlobeScene.swift */,
+				B00000000000000000000005 /* BorderData.swift */,
+				B00000000000000000000006 /* HapticsManager.swift */,
+				B00000000000000000000007 /* RippleManager.swift */,
+				B00000000000000000000008 /* CountryCard.swift */,
+				B00000000000000000000014 /* GlobeOverlays.swift */,
+				B00000000000000000000013 /* QuizPassport.swift */,
+				B00000000000000000000012 /* LiquidGlass.swift */,
+				B00000000000000000000015 /* AdBanner.swift */,
+				B00000000000000000000016 /* RemoveAdsStore.swift */,
+				B00000000000000000000017 /* PrivacyInfo.xcprivacy */,
+				B00000000000000000000018 /* Products.storekit */,
+				B00000000000000000000009 /* Info.plist */,
+				B0000000000000000000000C /* Assets.xcassets */,
+			);
+			path = GlobeApp;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000010 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000000A /* earth-texture-4096x2048.png */,
+				B0000000000000000000000B /* borders-10m-slim.geojson */,
+				B00000000000000000000020 /* country-names.csv */,
+				B00000000000000000000021 /* Localizable.xcstrings */,
+				B00000000000000000000010 /* milky-way-4096.jpg */,
+				B00000000000000000000011 /* milky-way-8k.jpg */,
+			);
+			name = Resources;
+			path = GlobeApp/Resources;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000002 /* GlobeApp */,
+				A00000000000000000000010 /* Resources */,
+				A00000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000000F /* GlobeApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000005 /* GlobeApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0000000000000000000000A /* Build configuration list for PBXNativeTarget "GlobeApp" */;
+			buildPhases = (
+				A00000000000000000000006 /* Sources */,
+				A00000000000000000000008 /* Frameworks */,
+				A00000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GlobeApp;
+			packageProductDependencies = (
+				D00000000000000000000002 /* GoogleMobileAds */,
+			);
+			productName = GlobeApp;
+			productReference = B0000000000000000000000F /* GlobeApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A00000000000000000000005 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A00000000000000000000009 /* Build configuration list for PBXProject "GlobeApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000003;
+			packageReferences = (
+				D00000000000000000000001 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			productRefGroup = A00000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000005 /* GlobeApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00000000000000000000009 /* earth-texture-4096x2048.png in Resources */,
+				C0000000000000000000000A /* borders-10m-slim.geojson in Resources */,
+				C00000000000000000000020 /* country-names.csv in Resources */,
+				C00000000000000000000021 /* Localizable.xcstrings in Resources */,
+				C0000000000000000000000B /* Assets.xcassets in Resources */,
+				C0000000000000000000000E /* milky-way-4096.jpg in Resources */,
+				C0000000000000000000000F /* milky-way-8k.jpg in Resources */,
+				C00000000000000000000016 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00000000000000000000001 /* GlobeApp.swift in Sources */,
+				C00000000000000000000002 /* ContentView.swift in Sources */,
+				C00000000000000000000003 /* GlobeView.swift in Sources */,
+				C00000000000000000000004 /* GlobeScene.swift in Sources */,
+				C00000000000000000000005 /* BorderData.swift in Sources */,
+				C00000000000000000000006 /* HapticsManager.swift in Sources */,
+				C00000000000000000000007 /* RippleManager.swift in Sources */,
+				C00000000000000000000008 /* CountryCard.swift in Sources */,
+				C00000000000000000000012 /* GlobeOverlays.swift in Sources */,
+				C00000000000000000000011 /* QuizPassport.swift in Sources */,
+				C00000000000000000000010 /* LiquidGlass.swift in Sources */,
+				C00000000000000000000013 /* AdBanner.swift in Sources */,
+				C00000000000000000000015 /* RemoveAdsStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D00000000000000000000001 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D00000000000000000000002 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D00000000000000000000001 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A0000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFS = "";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A0000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFS = "";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A0000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GlobeApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Earth Fidget";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.globe.fidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A0000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GlobeApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Earth Fidget";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.globe.fidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000009 /* Build configuration list for PBXProject "GlobeApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0000000000000000000000B /* Debug */,
+				A0000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0000000000000000000000A /* Build configuration list for PBXNativeTarget "GlobeApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0000000000000000000000D /* Debug */,
+				A0000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}
